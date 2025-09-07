@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: "Frank Ruhl Libre", serif;
+  background-color: #012615;
+  color: #bddef2;
+}
+nav {
+  background-color: #7ab3bf;
+  padding: 12px 0;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+nav li {
+  margin: 0 15px;
+}
+nav a {
+  text-decoration: none;
+  color: #012615;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+.content-box {
+  margin: 40px;
+  padding: 20px;
+  background-color: rgba(186, 222, 242, 0.1);
+  border-radius: 10px;
+}
+h1 {
+  font-family: "Quattrocento", serif;
+}
+h1,
+h2,
+p {
+  margin: 15px 0;
+}
+.content-box img {
+  display: block;
+  width: 300px;
+  margin: 20px auto;
+}
+.link-box {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid #7ab3bf;
+  border-radius: 8px;
+  background-color: #bddef2;
+  color: #012615;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 15px 0;
+}
